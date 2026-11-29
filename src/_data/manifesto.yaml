@@ -1,0 +1,156 @@
+# Bump the version and date whenever the manifesto text changes,
+# and add a line to CHANGELOG.md.
+version: "0.4"
+status: Draft
+last_updated: 2026-11-29
+
+preamble: >-
+  Software reflects what the people who build it understand about a domain.
+  We build that understanding by modeling together with domain experts,
+  developers and everyone else involved. Working this way, we have learned
+  to put more weight on:
+
+# The items on the left ("value") matter more to us than the items on the
+# right ("over"), even though the items on the right have their place.
+closing: >-
+  The items on the right still matter. We simply give the items on the
+  left more weight.
+
+principles:
+  - id: collaboration
+    value: Collaboration
+    over: individual opinion
+    text: >-
+      A model that a group builds together carries more knowledge than the
+      opinion of any single expert, architect or manager. We create models in
+      the room, with everyone who has a stake, instead of handing out the
+      model of one person for approval.
+  - id: diversity
+    value: Diversity of perspective and knowledge
+    over: unity
+    text: >-
+      Different roles, backgrounds and experiences see different parts of the
+      domain. We invite them on purpose and treat disagreement as a signal of
+      hidden knowledge, not as a problem to smooth over. Agreement that comes
+      too early usually means someone has not spoken yet.
+  - id: shared-understanding
+    value: Shared understanding
+    over: individual knowledge
+    text: >-
+      Knowledge that lives in a single head is a risk for the team and the
+      software. We aim for an understanding that the whole group shares,
+      expressed in a common language that carries into conversations,
+      documentation and code.
+  - id: iteration
+    value: Iteration
+    over: one throw
+    text: >-
+      The first model is rarely the right one. We sketch, challenge, throw
+      away and model again, and we come back to the model as the domain and
+      our understanding change.
+  - id: visualization
+    value: Visualization
+    over: spoken words
+    text: >-
+      Spoken words are gone the moment they are said, and everyone remembers
+      them differently. Stickies, diagrams and stories on a shared surface let
+      us point at the same thing, see the gaps and change them together.
+
+# Principles, grouped. Add a new group by adding another entry with a title,
+# an intro and its items.
+principle_groups:
+  - id: preconditions
+    title: Preconditions
+    intro: >-
+      What has to be in place before collaborative modeling can work.
+    items:
+      - id: time
+        title: Enough time for modeling and discussion
+        text: >-
+          Understanding a domain takes time, and the valuable insights often
+          come late, after the obvious has been said. We plan enough time for
+          modeling and for the discussions it starts, instead of squeezing a
+          session between other meetings.
+      - id: mapping
+        title: It is all about the mapping, not the map
+        text: >-
+          The value lies in the conversations, questions and discoveries while
+          we model, not in the diagram we end up with. A map nobody took part
+          in creating rarely conveys the understanding behind it.
+      - id: learn-and-challenge
+        title: Collaborative modeling is about learning and challenging the domain
+        text: >-
+          We do not model to document what we already know. We model to learn
+          what we do not know yet, and to question how the domain works today
+          and how it could work better.
+      - id: safe-room
+        title: It needs a safe room
+        text: >-
+          People only share what they do not know, what goes wrong and what
+          they disagree with when they feel safe to do so. Without that safety
+          the model shows the official process, not the real one.
+
+  - id: how-to
+    title: How to
+    intro: >-
+      How we invite, run and take part in collaborative modeling.
+    items:
+      - id: alignment
+        title: We go for alignment through conversation and trying things out
+        text: >-
+          We do not aim to win an argument or vote on a model. We talk, try out
+          a model, see where it breaks and adjust it until the group is aligned
+          on how the domain works.
+      - id: different-opinions
+        title: Different opinions are welcome
+        text: >-
+          A different opinion is a contribution, not a disruption. It often
+          points to a part of the domain the rest of the group has not seen yet.
+      - id: clear-invitation
+        title: Invitations contain a clear goal and expectations
+        text: >-
+          Everyone invited knows why the session takes place, what we want to
+          find out and what is expected of them. That lets people prepare, and
+          lets them decide whether they are the right ones to come.
+      - id: quiet-times
+        title: We allow quiet times
+        text: >-
+          Not everyone thinks out loud. We plan time for silent writing and
+          reflection, and we do not rush to fill a pause.
+      - id: invite-participation
+        title: We invite participation
+        text: >-
+          We actively ask people to contribute, especially those who have not
+          spoken yet, instead of waiting for them to speak up.
+      - id: easy-access
+        title: Access to the discussion is easy
+        text: >-
+          Joining needs no special tool, account or prior knowledge. The lower
+          the barrier, the more voices we hear.
+      - id: different-views
+        title: We invite different views
+        text: >-
+          Technology, business, UX, culture and every other angle that touches
+          the domain belong in the room. Each view reveals something the others
+          miss.
+      - id: lightweight
+        title: Collaboration is lightweight and does not need heavy learning
+        text: >-
+          A few stickies, a wall and a short explanation are enough to start.
+          Notation should never stand between people and their knowledge.
+      - id: no-wrong-words
+        title: There are no wrong words
+        text: >-
+          People describe the domain in their own words. We collect those words
+          first and agree on a common language later, instead of correcting
+          people while they share what they know.
+      - id: butterfly-ideas
+        title: Modeling is unconstrained and allows butterfly ideas
+        text: >-
+          Early ideas are fragile. We give them room to fly before we judge
+          them, and we do not force them into a structure too soon.
+      - id: everyone-welcome
+        title: Everyone is welcome
+        text: >-
+          Role, seniority and background do not decide who may take part.
+          Anyone with knowledge of, or a stake in, the domain is welcome.

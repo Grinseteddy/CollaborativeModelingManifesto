@@ -1,0 +1,9 @@
+node_modules/
+_site/
+.idea/
+.DS_Store
+
+# Original photo downloads (may contain location data)
+*.zip
+*.heic
+*.HEIC

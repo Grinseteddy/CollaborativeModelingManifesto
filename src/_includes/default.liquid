@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if title %}{{ title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="stylesheet" href="{{ '/assets/manifesto.css' | url }}">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="{{ '/' | url }}">{{ site.title }}</a>
+      <nav>
+        <a href="#manifesto">Values</a>
+        <a href="#principles">Principles</a>
+        <a href="#discuss">Discuss</a>
+        <a href="#about">About</a>
+        <a href="#impressions">Impressions</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    {{ content }}
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>
+        The manifesto is developed in the open on
+        <a href="https://github.com/{{ site.repository }}">GitHub</a>.
+        <a href="https://github.com/{{ site.repository }}/blob/main/CHANGELOG.md">Changelog</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

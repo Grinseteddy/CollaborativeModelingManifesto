@@ -1,2 +1,61 @@
-# CollaborativeModelingManifesto
-Page to collect discussions to the Collaborative Manifesto
+# Collaborative Modeling Manifesto
+
+Source of the discussion page at <https://collaborative-modeling-manifesto.org>. The page is built with [Eleventy](https://www.11ty.dev/) and hosted on Cloudflare Pages.
+
+## What is where
+
+| File | Content |
+| --- | --- |
+| `src/_data/manifesto.yaml` | The manifesto: version, status, last-update date, preamble and principles |
+| `CHANGELOG.md` | One entry per manifesto version |
+| `src/impressions/` | Impressions from conferences, one Markdown file each |
+| `src/index.liquid` | The page and its sections |
+| `src/_includes/default.liquid`, `src/assets/manifesto.css` | Page frame and styling |
+| `src/_data/site.json` | Title, domain and GitHub repository |
+
+## Preview locally
+
+You need Node.js 18 or newer.
+
+```sh
+npm install
+npm start
+```
+
+Then open <http://localhost:8080>. The page reloads when you save a file. Stop it with Ctrl+C.
+
+## Change the manifesto
+
+1. Edit the text in `src/_data/manifesto.yaml`.
+2. Raise `version` and set `last_updated` to today.
+3. Add an entry to `CHANGELOG.md`.
+
+## Add a conference impression
+
+Create a file such as `src/impressions/2027-03-15-kandddinsky.md`:
+
+```markdown
+---
+title: "Facilitators asked for a principle on remote sessions"
+conference: KanDDDinsky
+location: Berlin
+date: 2027-03-15
+link: https://example.org/conference
+author: Your Name
+image: /assets/impressions/kandddinsky-2027.jpg   # optional
+image_alt: Group around an EventStorming wall      # optional
+---
+
+A few sentences on what you saw and heard, and what it means for the manifesto.
+```
+
+Put images in `src/assets/impressions/`. The newest impression appears first.
+
+## Deploy on Cloudflare Pages
+
+1. Push this repository to GitHub.
+2. In the Cloudflare dashboard, open Workers & Pages → Create → Pages → Connect to Git, and pick this repository.
+3. Build settings: framework preset **Eleventy**, build command `npm run build`, output directory `_site`.
+4. After the first deploy, open the project's **Custom domains** tab and add `collaborative-modeling-manifesto.org` (and `www`). Cloudflare creates the DNS records itself, because the domain is in the same account.
+
+Every push to `main` then updates the page. Pull requests get their own preview URL.

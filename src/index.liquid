@@ -1,0 +1,96 @@
+---
+layout: default.liquid
+---
+{% assign m = manifesto %}
+{% assign repo = "https://github.com/" | append: site.repository %}
+
+<section class="hero">
+  <p class="status">
+    <span class="badge">{{ m.status }} v{{ m.version }}</span>
+    Last updated <time datetime="{{ m.last_updated | date: '%Y-%m-%d' }}">{{ m.last_updated | date: "%-d %B %Y" }}</time>
+  </p>
+  <h1>{{ site.title }}</h1>
+  <p class="lead">{{ m.preamble }}</p>
+</section>
+
+<section id="manifesto">
+  <h2>Values</h2>
+  <ol class="principles">
+    {% for p in m.principles %}
+    <li id="{{ p.id }}">
+      <h3><a class="anchor" href="#{{ p.id }}"><span class="value">{{ p.value }}</span> <span class="over">over {{ p.over }}</span></a></h3>
+      <p>{{ p.text }}</p>
+      {% capture topic %}{{ p.value }} over {{ p.over }}{% endcapture %}
+      <a class="discuss-link" href="{{ repo }}/discussions/new?category=ideas&amp;title={{ topic | url_encode }}">Discuss this value</a>
+    </li>
+    {% endfor %}
+  </ol>
+  {% if m.closing %}<p class="closing">{{ m.closing }}</p>{% endif %}
+</section>
+
+<section id="principles">
+  <h2>Principles</h2>
+  {% for g in m.principle_groups %}
+  <div class="principle-group" id="{{ g.id }}">
+    <h3 class="group-title">{{ g.title }}</h3>
+    {% if g.intro %}<p class="group-intro">{{ g.intro }}</p>{% endif %}
+    <ol class="principles">
+      {% for p in g.items %}
+      <li id="{{ p.id }}">
+        <h4><a class="anchor" href="#{{ p.id }}">{{ p.title }}</a></h4>
+        <p>{{ p.text }}</p>
+        <a class="discuss-link" href="{{ repo }}/discussions/new?category=ideas&amp;title={{ p.title | url_encode }}">Discuss this principle</a>
+      </li>
+      {% endfor %}
+    </ol>
+  </div>
+  {% endfor %}
+</section>
+
+<section id="discuss">
+  <h2>Join the discussion</h2>
+  <p>This is a draft. Every value and principle is open to challenge, and the text will change through your feedback. Each change gets a new version, listed in the <a href="{{ repo }}/blob/main/CHANGELOG.md">changelog</a>.</p>
+  <ul class="ways">
+    <li><strong>Comment on a value</strong> in the <a href="{{ repo }}/discussions">GitHub Discussions</a>, or use the link under each value.</li>
+    <li><strong>Suggest a wording</strong> by opening an <a href="{{ repo }}/issues/new">issue</a> or a pull request against <code>src/_data/manifesto.yaml</code>.</li>
+    <li><strong>Join the conversation on LinkedIn</strong>, where we post one value at a time. We collect the comments and bring them back here.</li>
+  </ul>
+</section>
+
+<section id="about">
+  <h2>About this manifesto</h2>
+  <p>Collaborative modeling brings domain experts, developers and everyone else involved together to explore and design software using visual techniques such as EventStorming, Domain Storytelling, Example Mapping or Wardley Mapping. Many practitioners share the same experiences and convictions about what makes these sessions work, but they are scattered across talks, books and conversations.</p>
+  <p>This manifesto tries to put them in one place, in words the community can agree on. It does not prescribe a method. It describes the attitude behind collaborative modeling, whatever technique you use.</p>
+</section>
+
+<section id="impressions">
+  <h2>Impressions from conferences</h2>
+  <p>Notes, quotes and photos from software conferences where collaborative modeling and this manifesto came up.</p>
+  {% assign impressions = collections.impressions %}
+  {% if impressions.size > 0 %}
+  <div class="impressions">
+    {% for i in impressions %}
+    {% assign d = i.data %}
+    <article class="impression">
+      {% if d.images %}
+      <div class="gallery{% if d.images.size == 1 %} single{% endif %}">
+        {% for img in d.images %}<a href="{{ img.src | url }}"><img src="{{ img.src | url }}" alt="{{ img.alt | escape }}" loading="lazy"></a>{% endfor %}
+      </div>
+      {% elsif d.image %}<img src="{{ d.image | url }}" alt="{{ d.image_alt | default: d.conference | escape }}" loading="lazy">{% endif %}
+      <div class="impression-body">
+        <p class="meta">
+          {% if d.conference %}{% if d.link %}<a href="{{ d.link }}">{{ d.conference }}</a>{% else %}{{ d.conference }}{% endif %} · {% endif %}
+          {% if d.location %}{{ d.location }} · {% endif %}
+          {{ i.date | date: "%B %Y" }}
+        </p>
+        <h3>{{ d.title }}</h3>
+        {{ i.templateContent }}
+        {% if d.author %}<p class="author">by {{ d.author }}</p>{% endif %}
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+  {% else %}
+  <p class="empty">No impressions yet. Were you at a conference where collaborative modeling came up? <a href="{{ repo }}/issues/new">Tell us about it</a>.</p>
+  {% endif %}
+</section>
