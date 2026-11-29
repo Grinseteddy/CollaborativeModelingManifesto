@@ -76,17 +76,17 @@ layout: default.liquid
     <article class="impression">
       {% if d.images %}
       <div class="gallery{% if d.images.size == 1 %} single{% endif %}">
-        {% for img in d.images %}<a href="{{ img.src | url }}"><img src="{{ img.src | url }}" alt="{{ img.alt | escape }}" loading="lazy"></a>{% endfor %}
+        {% for img in d.images %}<a href="{{ img.src | url }}"><img src="{{ img.src | url }}" alt="{{ img.alt }}" loading="lazy"></a>{% endfor %}
       </div>
-      {% elsif d.image %}<img src="{{ d.image | url }}" alt="{{ d.image_alt | default: d.conference | escape }}" loading="lazy">{% endif %}
+      {% elsif d.image %}<img src="{{ d.image | url }}" alt="{{ d.image_alt | default: d.conference }}" loading="lazy">{% endif %}
       <div class="impression-body">
         <p class="meta">
-          {% if d.conference %}{% if d.link %}<a href="{{ d.link }}">{{ d.conference }}</a>{% else %}{{ d.conference }}{% endif %} · {% endif %}
+          {% if d.conference %}{% assign scheme = d.link | slice: 0, 8 %}{% if scheme == "https://" %}<a href="{{ d.link }}">{{ d.conference }}</a>{% else %}{{ d.conference }}{% endif %} · {% endif %}
           {% if d.location %}{{ d.location }} · {% endif %}
           {{ i.date | date: "%B %Y" }}
         </p>
         <h3>{{ d.title }}</h3>
-        {{ i.templateContent }}
+        {{ i.templateContent | raw }}
         {% if d.author %}<p class="author">by {{ d.author }}</p>{% endif %}
       </div>
     </article>

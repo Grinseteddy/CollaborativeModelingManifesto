@@ -2,6 +2,13 @@ import yaml from "js-yaml";
 
 export default function (eleventyConfig) {
   // Allow data files such as src/_data/manifesto.yaml
+  // Escape every {{ }} output by default; trusted HTML must opt in with | raw (SEC-04)
+  eleventyConfig.setLiquidOptions({ outputEscape: "escape" });
+  // Raw HTML in Markdown is shown as text, not rendered (SEC-04)
+  eleventyConfig.amendLibrary("md", (md) => md.set({ html: false }));
+  // Security headers for Cloudflare static assets (SEC-01)
+  eleventyConfig.addPassthroughCopy({ "src/_headers": "_headers" });
+
   eleventyConfig.addDataExtension("yaml,yml", (contents) => yaml.load(contents));
 
   // Copy styles and web images only, never zips or original photos
