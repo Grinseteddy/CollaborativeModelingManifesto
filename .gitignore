@@ -7,3 +7,6 @@ _site/
 *.zip
 *.heic
 *.HEIC
+
+# Local Cloudflare dev state
+.wrangler/

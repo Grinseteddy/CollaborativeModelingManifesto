@@ -15,7 +15,7 @@ Source of the discussion page at <https://collaborative-modeling-manifesto.org>.
 
 ## Preview locally
 
-You need Node.js 18 or newer.
+You need Node.js 22 or newer.
 
 ```sh
 npm install
@@ -49,7 +49,11 @@ image_alt: Group around an EventStorming wall      # optional
 A few sentences on what you saw and heard, and what it means for the manifesto.
 ```
 
-Put images in `src/assets/impressions/`. The newest impression appears first.
+Put images in `src/assets/impressions/`. The newest impression appears first. Text in impressions is plain Markdown: raw HTML is shown as text, and `link` must start with `https://`.
+
+## Security checks
+
+`npm run build` also runs `scripts/security-check.mjs`. It builds a copy of the site with hostile content to make sure nothing executable reaches the page. It also checks the security headers in `src/_headers` and some repository hygiene. If a check fails, the build fails, and so does the Cloudflare deploy. The last review is in `reviews/manifesto-page-security.md`.
 
 ## Deploy on Cloudflare Pages
 
