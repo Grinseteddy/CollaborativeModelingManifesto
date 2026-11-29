@@ -1,0 +1,47 @@
+title: ""
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for contributing to the Collaborative Modeling Manifesto.
+        Please read the [discussion rules](https://github.com/Grinseteddy/CollaborativeModelingManifesto/blob/main/CONTRIBUTING.md) first.
+        Promotional posts and generic, mass-produced text are removed.
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Which part of the manifesto is this about?
+      options:
+        - A value (X over Y)
+        - A precondition
+        - A "how to" principle
+        - Something missing
+        - The manifesto as a whole
+    validations:
+      required: true
+  - type: textarea
+    id: point
+    attributes:
+      label: Your point
+      description: What do you agree with, disagree with or want to change, and why?
+    validations:
+      required: true
+  - type: textarea
+    id: experience
+    attributes:
+      label: Your experience
+      description: A situation from a real modeling session that backs up your point. A few sentences are enough.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed wording (optional)
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Discussion rules
+      options:
+        - label: This post is my own contribution and not promotion for a product, service, training or event.
+          required: true
+        - label: I have read the code of conduct.
+          required: true

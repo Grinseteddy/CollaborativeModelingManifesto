@@ -1,0 +1,30 @@
+title: ""
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share an impression from a conference, meetup or workshop where collaborative modeling came up.
+        Please read the [discussion rules](https://github.com/Grinseteddy/CollaborativeModelingManifesto/blob/main/CONTRIBUTING.md) first.
+  - type: input
+    id: event
+    attributes:
+      label: Event, place and date
+      placeholder: "KanDDDinsky, Berlin, October 2026"
+    validations:
+      required: true
+  - type: textarea
+    id: impression
+    attributes:
+      label: Your impression
+      description: What did you see or hear, and what does it mean for the manifesto? Photos are welcome.
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Discussion rules
+      options:
+        - label: Everyone recognisable in my photos has agreed to their publication.
+          required: true
+        - label: This post is not promotion for a product, service, training or event.
+          required: true

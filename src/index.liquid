@@ -55,6 +55,7 @@ layout: default.liquid
     <li><strong>Suggest a wording</strong> by opening an <a href="{{ repo }}/issues/new">issue</a> or a pull request against <code>src/_data/manifesto.yaml</code>.</li>
     <li><strong>Join the conversation on LinkedIn</strong>, where we post one value at a time. We collect the comments and bring them back here.</li>
   </ul>
+  <p class="rules">We are interested in your own experience from real modeling sessions. Promotional posts and generic, mass-produced text are removed. Please read the <a href="{{ repo }}/blob/main/CONTRIBUTING.md">discussion rules</a> and the <a href="{{ repo }}/blob/main/CODE_OF_CONDUCT.md">code of conduct</a> before you post.</p>
 </section>
 
 <section id="about">
@@ -65,7 +66,7 @@ layout: default.liquid
 
 <section id="impressions">
   <h2>Impressions from conferences</h2>
-  <p>Notes, quotes and photos from software conferences where collaborative modeling and this manifesto came up.</p>
+  <p>Notes, quotes and photos from software conferences where collaborative modeling and this manifesto came up. Were you there too? <a href="{{ repo }}/discussions/new?category=show-and-tell">Share your impression</a>.</p>
   {% assign impressions = collections.impressions %}
   {% if impressions.size > 0 %}
   <div class="impressions">
@@ -91,6 +92,6 @@ layout: default.liquid
     {% endfor %}
   </div>
   {% else %}
-  <p class="empty">No impressions yet. Were you at a conference where collaborative modeling came up? <a href="{{ repo }}/issues/new">Tell us about it</a>.</p>
+  <p class="empty">No impressions yet. Were you at a conference where collaborative modeling came up? <a href="{{ repo }}/discussions/new?category=show-and-tell">Tell us about it</a>.</p>
   {% endif %}
 </section>
