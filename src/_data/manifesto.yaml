@@ -1,8 +1,8 @@
 # Bump the version and date whenever the manifesto text changes,
 # and add a line to CHANGELOG.md.
-version: "0.4"
+version: "0.5"
 status: Draft
-last_updated: 2026-11-29
+last_updated: 2026-12-01
 
 preamble: >-
   Software reflects what the people who build it understand about a domain.
@@ -27,7 +27,7 @@ principles:
       model of one person for approval.
   - id: diversity
     value: Diversity of perspective and knowledge
-    over: unity
+    over: absence of conflict
     text: >-
       Different roles, backgrounds and experiences see different parts of the
       domain. We invite them on purpose and treat disagreement as a signal of
@@ -35,26 +35,28 @@ principles:
       too early usually means someone has not spoken yet.
   - id: shared-understanding
     value: Shared understanding
-    over: individual knowledge
+    over: a finished model
     text: >-
-      Knowledge that lives in a single head is a risk for the team and the
-      software. We aim for an understanding that the whole group shares,
-      expressed in a common language that carries into conversations,
-      documentation and code.
+      A model is only as useful as the understanding behind it. A polished
+      diagram that only its author can explain helps nobody. We aim for an
+      understanding that the whole group shares, expressed in a common
+      language that carries into conversations, documentation and code.
   - id: iteration
-    value: Iteration
-    over: one throw
+    value: Iterative improvement
+    over: getting it right the first time
     text: >-
       The first model is rarely the right one. We sketch, challenge, throw
       away and model again, and we come back to the model as the domain and
       our understanding change.
   - id: visualization
-    value: Visualization
-    over: spoken words
+    value: Tangible models
+    over: ephemeral discussion
     text: >-
       Spoken words are gone the moment they are said, and everyone remembers
-      them differently. Stickies, diagrams and stories on a shared surface let
-      us point at the same thing, see the gaps and change them together.
+      them differently. We talk while we model, but we make the model
+      tangible: stickies, diagrams, stories, physical objects or a scene we
+      act out. A model in front of us lets us point at the same thing, see the
+      gaps and change it together.
 
 # Principles, grouped. Add a new group by adding another entry with a title,
 # an intro and its items.

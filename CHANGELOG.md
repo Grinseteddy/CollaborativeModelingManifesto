@@ -2,6 +2,20 @@
 
 All changes to the manifesto text are listed here, newest first.
 
+## 0.5 (2026-12-01)
+
+Reworded the value pairs so that each side names something of value and both sides
+relate to the same concept, following a comment on LinkedIn:
+
+- "Diversity of perspective and knowledge over unity" became "Diversity of perspective
+  and knowledge over absence of conflict". Diversity and unity are not opposites.
+- "Shared understanding over individual knowledge" became "Shared understanding over a
+  finished model". The old pair repeated "Collaboration over individual opinion".
+- "Iteration over one throw" became "Iterative improvement over getting it right the
+  first time".
+- "Visualization over spoken words" became "Tangible models over ephemeral discussion".
+  Models can also be physical or acted out, and we still talk while we model.
+
 ## 0.4 (2026-11-29)
 
 - Added the principle group "How to" with eleven principles: alignment through conversation
