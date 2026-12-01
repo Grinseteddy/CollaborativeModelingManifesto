@@ -1,4 +1,4 @@
-import yaml from "js-yaml";
+import { load } from "js-yaml";
 
 export default function (eleventyConfig) {
   // Allow data files such as src/_data/manifesto.yaml
@@ -9,7 +9,7 @@ export default function (eleventyConfig) {
   // Security headers for Cloudflare static assets (SEC-01)
   eleventyConfig.addPassthroughCopy({ "src/_headers": "_headers" });
 
-  eleventyConfig.addDataExtension("yaml,yml", (contents) => yaml.load(contents));
+  eleventyConfig.addDataExtension("yaml,yml", (contents) => load(contents));
 
   // Copy styles and web images only, never zips or original photos
   eleventyConfig.addPassthroughCopy("src/assets/**/*.{css,jpg,jpeg,png,webp,svg}");
