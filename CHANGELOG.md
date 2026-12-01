@@ -9,8 +9,9 @@ relate to the same concept, following a comment on LinkedIn:
 
 - "Diversity of perspective and knowledge over unity" became "Diversity of perspective
   and knowledge over absence of conflict". Diversity and unity are not opposites.
-- "Shared understanding over individual knowledge" became "Shared understanding over a
-  finished model". The old pair repeated "Collaboration over individual opinion".
+- Merged "Shared understanding over individual knowledge" into the first pair, which is
+  now "Collaboration and shared understanding over individual opinion". The two pairs
+  said nearly the same thing. The manifesto now has four value pairs.
 - "Iteration over one throw" became "Iterative improvement over getting it right the
   first time".
 - "Visualization over spoken words" became "Tangible models over ephemeral discussion".

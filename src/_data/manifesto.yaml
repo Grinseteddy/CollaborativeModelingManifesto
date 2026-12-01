@@ -18,13 +18,17 @@ closing: >-
 
 principles:
   - id: collaboration
-    value: Collaboration
+    value: Collaboration and shared understanding
     over: individual opinion
     text: >-
       A model that a group builds together carries more knowledge than the
       opinion of any single expert, architect or manager. We create models in
       the room, with everyone who has a stake, instead of handing out the
-      model of one person for approval.
+      model of one person for approval. A model is only as useful as the
+      understanding behind it, and a polished diagram that only its author can
+      explain helps nobody. We aim for an understanding that the whole group
+      shares, expressed in a common language that carries into conversations,
+      documentation and code.
   - id: diversity
     value: Diversity of perspective and knowledge
     over: absence of conflict
@@ -33,14 +37,6 @@ principles:
       domain. We invite them on purpose and treat disagreement as a signal of
       hidden knowledge, not as a problem to smooth over. Agreement that comes
       too early usually means someone has not spoken yet.
-  - id: shared-understanding
-    value: Shared understanding
-    over: a finished model
-    text: >-
-      A model is only as useful as the understanding behind it. A polished
-      diagram that only its author can explain helps nobody. We aim for an
-      understanding that the whole group shares, expressed in a common
-      language that carries into conversations, documentation and code.
   - id: iteration
     value: Iterative improvement
     over: getting it right the first time
