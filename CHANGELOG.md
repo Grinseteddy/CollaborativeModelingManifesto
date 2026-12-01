@@ -15,7 +15,9 @@ relate to the same concept, following a comment on LinkedIn:
 - "Iteration over one throw" became "Iterative improvement over getting it right the
   first time".
 - "Visualization over spoken words" became "Tangible models over ephemeral discussion".
-  Models can also be physical or acted out, and we still talk while we model.
+  Models can also be physical or acted out, and we still talk while we model. The
+  explanation now says that everyone must be able to perceive and change the model,
+  whatever their abilities.
 - Added the principle "Modeling is accessible to people with disabilities" to the group
   "How to".
 
