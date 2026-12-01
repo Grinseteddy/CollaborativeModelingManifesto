@@ -8,6 +8,9 @@ export default function (eleventyConfig) {
   eleventyConfig.amendLibrary("md", (md) => md.set({ html: false }));
   // Security headers for Cloudflare static assets (SEC-01)
   eleventyConfig.addPassthroughCopy({ "src/_headers": "_headers" });
+  // Google Search Console ownership check, served unchanged at the site root
+  eleventyConfig.addPassthroughCopy("src/googlec6954c5874db1446.html");
+  eleventyConfig.ignores.add("src/googlec6954c5874db1446.html");
 
   eleventyConfig.addDataExtension("yaml,yml", (contents) => load(contents));
 
