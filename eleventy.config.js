@@ -11,6 +11,8 @@ export default function (eleventyConfig) {
   // Google Search Console ownership check, served unchanged at the site root
   eleventyConfig.addPassthroughCopy("src/googlec6954c5874db1446.html");
   eleventyConfig.ignores.add("src/googlec6954c5874db1446.html");
+  // Lets search engines find the sitemap
+  eleventyConfig.addPassthroughCopy("src/robots.txt");
 
   eleventyConfig.addDataExtension("yaml,yml", (contents) => load(contents));
 
