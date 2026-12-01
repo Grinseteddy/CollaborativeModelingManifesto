@@ -16,6 +16,8 @@ relate to the same concept, following a comment on LinkedIn:
   first time".
 - "Visualization over spoken words" became "Tangible models over ephemeral discussion".
   Models can also be physical or acted out, and we still talk while we model.
+- Added the principle "Modeling is accessible to people with disabilities" to the group
+  "How to".
 
 ## 0.4 (2026-11-29)
 

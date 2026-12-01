@@ -125,6 +125,15 @@ principle_groups:
         text: >-
           Joining needs no special tool, account or prior knowledge. The lower
           the barrier, the more voices we hear.
+      - id: accessibility
+        title: Modeling is accessible to people with disabilities
+        text: >-
+          A wall of stickies assumes that everyone can see, stand, reach and
+          write by hand. We ask people about their needs before the session and
+          adapt the format: readable colours and fonts, models described out
+          loud, surfaces that can be reached while seated, tactile or digital
+          alternatives, captions and regular breaks. Accessibility is part of
+          planning a session, not an afterthought.
       - id: different-views
         title: We invite different views
         text: >-
